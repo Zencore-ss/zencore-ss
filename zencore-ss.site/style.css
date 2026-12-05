@@ -56,11 +56,11 @@ h1, h2, h3, p { margin-top: 0; }
 .orbit { position: absolute; border: 1px solid rgba(117, 228, 208, .33); border-radius: 50%; left: 50%; top: 49%; transform: translate(-50%, -50%) rotate(-24deg); }
 .orbit-one { width: 310px; height: 180px; }
 .orbit-two { width: 390px; height: 245px; transform: translate(-50%, -50%) rotate(43deg); border-color: rgba(131, 170, 255, .24); }
-.core { position: absolute; left: 50%; top: 49%; width: 158px; height: 158px; transform: translate(-50%, -50%) rotate(45deg); display: grid; place-items: center; border: 1px solid rgba(117, 228, 208, .7); background: linear-gradient(135deg, rgba(117, 228, 208, .12), rgba(131, 170, 255, .06)); box-shadow: 0 0 70px rgba(70, 194, 184, .12), inset 0 0 35px rgba(117, 228, 208, .09); }
-.core::before, .core::after { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(117, 228, 208, .28); }
-.core::after { inset: 25px; border-color: rgba(131, 170, 255, .25); }
-.core-inner { transform: rotate(-45deg); font-size: 47px; font-weight: 800; letter-spacing: -.12em; color: var(--text); }
-.core-inner span { color: var(--cyan); }
+.core { position: absolute; left: 50%; top: 49%; width: 158px; height: 158px; transform: translate(-50%, -50%) rotate(45deg); display: grid; place-items: center; border: 1px solid rgba(198, 164, 106, .5); background: linear-gradient(135deg, rgba(198, 164, 106, .09), rgba(122, 96, 62, .045)); box-shadow: 0 0 55px rgba(198, 164, 106, .09), inset 0 0 30px rgba(198, 164, 106, .07); }
+.core::before, .core::after { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(198, 164, 106, .2); }
+.core::after { inset: 25px; border-color: rgba(150, 122, 82, .18); }
+.core-inner { transform: rotate(-45deg); font-size: 33px; font-weight: 800; letter-spacing: -.1em; color: var(--text); }
+.core-inner span { color: #c6a46a; }
 .visual-tag, .coordinate, .visual-index { position: absolute; color: var(--muted); font: 9px var(--mono); letter-spacing: .1em; }
 .tag-top { top: 35px; left: 30px; display: flex; align-items: center; gap: 9px; }
 .tag-line { width: 23px; height: 1px; background: var(--cyan); }
@@ -106,6 +106,7 @@ h1, h2, h3, p { margin-top: 0; }
 .contact-side p { color: var(--muted); font-size: 12px; line-height: 1.9; }
 .button-outline { background: transparent; border-color: rgba(117, 228, 208, .45); color: var(--cyan); }
 .button-outline:hover { background: rgba(117, 228, 208, .08); }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 14px; }
 .copy-feedback { min-height: 18px; margin: 10px 0 0 !important; color: var(--cyan) !important; font: 10px var(--mono); }
 .site-footer { min-height: 90px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); }
 .footer-brand { font-size: 12px; }

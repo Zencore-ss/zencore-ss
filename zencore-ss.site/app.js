@@ -20,6 +20,8 @@ navigation.querySelectorAll("a").forEach((link) => {
   });
 });
 
+const contactEmail = "crypto_code_weaver_syndicate@proton.me";
+
 const copyButton = document.getElementById("copy-profile");
 const copyFeedback = document.getElementById("copy-feedback");
 
@@ -29,5 +31,17 @@ copyButton.addEventListener("click", async () => {
     copyFeedback.textContent = "GitHub profile copied.";
   } catch {
     copyFeedback.textContent = profileUrl;
+  }
+});
+
+const emailButton = document.getElementById("copy-email");
+const emailFeedback = document.getElementById("copy-email-feedback");
+
+emailButton.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(contactEmail);
+    emailFeedback.textContent = "Email address copied.";
+  } catch {
+    emailFeedback.textContent = contactEmail;
   }
 });
