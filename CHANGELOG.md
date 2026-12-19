@@ -1,14 +1,18 @@
 # Changelog
 
-All notable changes to this demonstration site are documented here.
+All notable changes to this development-branch website prototype are documented here.
 
 ## Unreleased
-- Expanded the single-page landing page into a seven-page Zencore-SS website prototype: Home, About, Services, Projects, Ecosystem, Security, and Contact.
-- Added a Palette Lab with interactive HEX swatches for the extracted Shadowstep / Zencore visual palette, including both supplied Royal Violet candidates.
-- Established shared CSS design tokens for the dark, violet, cyan, magenta, metallic, gold, parchment, and special-purpose color families.
-- Reworked the visual treatment around obsidian and abyssal foundations, layered violet atmosphere, electric cyan details, and restrained metallic accents; removed the previous bright-blue-led visual direction.
-- Added shared responsive navigation, page layouts, palette swatch copy interaction, and contact copy interaction.
-- Kept the site dependency-free: plain HTML, CSS, and browser JavaScript.
-- Kept project links scoped to the Zencore-SS organization repositories represented in this prototype.
-- Preserved the existing general contact address; newly created addresses are not assigned public purposes here.
-- This is a development-branch prototype and has not been deployed.
+
+- Reframed the site around one independent, self-taught developer and the work being built; removed company, agency, commercial-services, and enterprise-style positioning.
+- Reworked the home page around a hands-on cycle of building, testing, understanding failures, and rebuilding.
+- Replaced the Services positioning with an open-ended Focus page describing current technical interests rather than contracted offerings.
+- Reworked the About page to speak directly in the developer's voice and distinguish the person and work from a legal business or team.
+- Expanded the Work page to acknowledge that some experiments remain on local machines and removable storage rather than being published on GitHub.
+- Added a flexible Workbench page whose structure can evolve with the projects and environments.
+- Reframed the Method page around controlled experiments, isolation, observation, and failure analysis.
+- Preserved the existing public contact address without assigning purposes to other addresses.
+- Preserved the full extracted color palette, both Royal Violet candidates, and the interactive HEX copy behavior.
+- Reformatted the HTML, CSS, and JavaScript into readable source files.
+- Kept the site dependency-light, responsive, and compatible with static hosting.
+- This work is on the development branch only and has not been deployed.
