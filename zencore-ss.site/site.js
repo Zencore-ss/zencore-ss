@@ -74,8 +74,7 @@ const palette = {
     ["Neon Cyan", "#00F0FF", "High-intensity trace"],
     ["Cosmic Aqua", "#4CC9F0", "Lighter cyan-blue accent"],
     ["Aqua Blue", "#00B4D8", "Secondary cyan trace"],
-    ["Kosmo Blue", "#0077B6", "Faction-specific deep blue"],
-    ["Helion Amber", "#FFB703", "Faction-specific gold"]
+    ["Kosmo Blue", "#0077B6", "Faction-specific deep blue"]
   ],
   magenta: [
     ["Neon Magenta", "#D92680", "Reddish-purple circuit trace"],
@@ -95,6 +94,7 @@ const palette = {
     ["Antique Gold / Brass", "#C49B58", "Warm metallic accent"],
     ["Radiant Amber Gold", "#F4B41A", "Celestial gold"],
     ["Helion Gold", "#FFD166", "Light gold highlight"],
+    ["Helion Amber", "#FFB703", "Faction-specific gold"],
     ["Parchment Warm Gray", "#D8D1C2", "Warm neutral"]
   ],
   special: [
@@ -134,3 +134,46 @@ document.querySelectorAll("[data-palette-group]").forEach((group) => {
     group.append(button);
   });
 });
+
+// The catalogue is static HTML so every project remains available without JS.
+const catalogControls = document.querySelector("[data-catalog-controls]");
+if (catalogControls) {
+  const search = catalogControls.querySelector("#project-search");
+  const category = catalogControls.querySelector("#project-category");
+  const count = catalogControls.querySelector("[data-catalog-count]");
+  const empty = document.querySelector("[data-catalog-empty]");
+  const cards = Array.from(document.querySelectorAll("[data-project]"));
+
+  function filterProjects() {
+    const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    const selectedCategory = category.value;
+    let visible = 0;
+
+    for (const card of cards) {
+      const content = card.textContent.toLowerCase();
+      const matches = terms.every((term) => content.includes(term)) &&
+        (!selectedCategory || card.dataset.category === selectedCategory);
+      card.hidden = !matches;
+      if (matches) visible++;
+    }
+
+    count.textContent = `${visible} of ${cards.length} projects`;
+    empty.hidden = visible !== 0;
+  }
+
+  catalogControls.hidden = false;
+  search.addEventListener("input", filterProjects);
+  category.addEventListener("change", filterProjects);
+  filterProjects();
+
+  // Direct links to specific projects must work even after using the filter.
+  window.addEventListener("hashchange", () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.matches("[data-project]") && target.hidden) {
+      search.value = "";
+      category.value = "";
+      filterProjects();
+      target.scrollIntoView();
+    }
+  });
+}

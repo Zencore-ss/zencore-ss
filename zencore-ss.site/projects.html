@@ -1,13 +1,354 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#090A0F"><meta name="description" content="Selected software and tooling projects, plus a view into work that is still being developed privately."><title>Work | Zencore-SS</title><link rel="stylesheet" href="style.css"><script src="site.js" defer></script></head>
-<body><div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="ambient ambient-c"></div>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark"><i></i><i></i><i></i></span><span>ZENCORE<span class="brand-period">.</span></span></a><nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" aria-current="page">Work</a><a href="services.html">Focus</a><a href="ecosystem.html">Workbench</a><a href="security.html">Method</a><a href="contact.html">Contact</a></nav><a class="header-link" href="contact.html">Get in touch <span>↗</span></a><button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button></header>
-<main><section class="page-hero wrap"><div class="eyebrow">03 / PROJECTS & EXPERIMENTS</div><h1>Not just ideas.<br><span class="gradient-text">Things being built.</span></h1><p>A few projects with public repositories. This is a snapshot, not a complete inventory, and the linked repositories are the authority on their current state.</p></section>
-<section class="content-section wrap"><div class="card-grid">
-<article class="card"><div class="card-top"><span>01 / DESKTOP</span><span class="card-symbol">↗</span></div><h3>MyLoAI</h3><p>A desktop control center for working with local and cloud language models across providers.</p><div class="tags"><span>PYTHON</span><span>DESKTOP</span><span>LLM</span></div><a class="project-link" href="https://github.com/Zencore-ss/myloai" target="_blank" rel="noopener">OPEN REPOSITORY ↗</a></article>
-<article class="card"><div class="card-top"><span>02 / TERMINAL</span><span class="card-symbol">↗</span></div><h3>Navi</h3><p>A C++ terminal text-editor project exploring a hybrid editing workflow with ncurses.</p><div class="tags"><span>C++17</span><span>NCURSES</span><span>TUI</span></div><a class="project-link" href="https://github.com/Zencore-ss/navi" target="_blank" rel="noopener">OPEN REPOSITORY ↗</a></article>
-<article class="card"><div class="card-top"><span>03 / PACKAGING</span><span class="card-symbol">↗</span></div><h3>Zencore packages</h3><p>Termux package repository and related package-distribution work.</p><div class="tags"><span>TERMUX</span><span>PACKAGING</span></div><a class="project-link" href="https://github.com/Zencore-ss/zencore" target="_blank" rel="noopener">OPEN REPOSITORY ↗</a></article>
-</div></section>
-<section class="content-section wrap"><div class="workbench-panel"><div class="eyebrow">OFF-REPOSITORY WORK</div><h2>GitHub isn't the whole workbench.</h2><p>Some experiments are still on my laptop. Some are on USB flash drives. Some live on storage that has been repurposed for a particular test setup. They don't need a public repository to be real, and I won't pretend this page is a complete inventory.</p><p>As projects become useful to show, explain, or share, they can find a place here. Until then, the work can stay where it is.</p></div></section>
-<section class="content-section wrap"><a class="button button-outline" href="https://github.com/orgs/Zencore-ss/repositories" target="_blank" rel="noopener">Browse Zencore-SS repositories <span>↗</span></a></section></main>
-<footer class="site-footer wrap"><a class="brand footer-brand" href="index.html"><span class="brand-mark"><i></i><i></i><i></i></span><span>ZENCORE<span class="brand-period">.</span></span></a><a class="footer-note" href="palette.html">PALETTE LAB ↗</a><span class="footer-note">SOFTWARE / SYSTEMS / EXPERIMENTS</span><span class="footer-copy">© <span data-year></span> ZENCORE-SS</span></footer></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090A0F">
+    <meta name="description" content="Public software repositories, documented future work, and independent book publishing.">
+    <title>Work | Zencore-SS</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+    <div class="ambient ambient-c"></div>
+    <header class="site-header">
+      <a class="brand" href="index.html"><span class="brand-mark"><i></i><i></i><i></i></span><span>ZENCORE<span class="brand-period">.</span></span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" aria-current="page">Work</a>
+        <a href="services.html">Focus</a>
+        <a href="ecosystem.html">Workbench</a>
+        <a href="security.html">Method</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="header-link" href="contact.html">Get in touch <span>↗</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    </header>
+    <main>
+      <section class="page-hero wrap">
+        <div class="eyebrow">PUBLIC REPOSITORIES</div>
+        <h1>What I'm <span class="gradient-text">building.</span></h1>
+        <p>Tools, applications, and experiments I have published on GitHub. The repository versions below are a snapshot as of December 30, 2026; they are not necessarily downloadable releases.</p>
+        <div class="contact-actions">
+          <a class="button button-outline" href="#repositories">Repositories</a>
+          <a class="button button-outline" href="#upcoming">Upcoming work</a>
+          <a class="button button-outline" href="#books">Books</a>
+        </div>
+      </section>
+      <section class="content-section wrap" id="repositories">
+        <h2>Software and tooling</h2>
+        <p class="content-copy">Original public projects from both of my GitHub accounts. Expand a project's limitations for the details before trying it.</p>
+        <div class="catalog-controls" data-catalog-controls="" hidden="">
+          <label for="project-search">Find a project</label>
+          <input id="project-search" type="search" placeholder="Name, tool, or keyword">
+          <label for="project-category">Category</label>
+          <select id="project-category">
+            <option value="">All categories</option>
+            <option>Terminal</option>
+            <option>Build &amp; packaging</option>
+            <option>Desktop &amp; AI</option>
+            <option>Web</option>
+          </select>
+          <p class="catalog-count" data-catalog-count role="status"></p>
+        </div>
+        <div class="card-grid project-grid">
+          <article class="card project-card" id="fate" data-project="" data-category="Terminal">
+            <div class="card-top">
+              <span>TERMINAL</span>
+            </div>
+            <h3>FATE — Fucking Advanced Text Editor</h3>
+            <p class="project-state">0.9.0 · development</p>
+            <p>A terminal text editor with nano-style Insert mode, vi-style Normal mode, multiple buffers, syntax highlighting and marked-region tools.</p>
+            <details class="project-details">
+              <summary>Limitations and status</summary>
+              <p>Search is literal and case-sensitive. Files load in full, undo stores full snapshots, and full grapheme editing and nanorc compatibility are not complete.</p>
+            </details>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/Zencore-ss/FuckingAdvancedTextEditor" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/FuckingAdvancedTextEditor/blob/development/docs/ROADMAP.md" target="_blank" rel="noopener noreferrer">Roadmap <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/FuckingAdvancedTextEditor/blob/development/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card project-card" id="sme" data-project="" data-category="Terminal">
+            <div class="card-top">
+              <span>TERMINAL</span>
+            </div>
+            <h3>showMeEverything</h3>
+            <p class="project-state">3.8.2 · main</p>
+            <p>Search Linux filesystems, shell variables, processes and package-manager data with one CLI and optional graphical frontends.</p>
+            <details class="project-details">
+              <summary>Limitations and status</summary>
+              <p>An empty search can return an unrestricted inventory of selected scopes. Never feed unattended results into destructive commands; newline-containing filenames are ambiguous.</p>
+            </details>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/GR00T-User-706/showMeEverything" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/GR00T-User-706/showMeEverything/blob/main/README.md" target="_blank" rel="noopener noreferrer">Usage and warnings <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/GR00T-User-706/showMeEverything/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card project-card" id="grab" data-project="" data-category="Terminal">
+            <div class="card-top">
+              <span>TERMINAL</span>
+            </div>
+            <h3>GRAB</h3>
+            <p class="project-state">1.7.1 · main</p>
+            <p>Termux downloader with a Bash/curl CLI, optional Textual frontend, URL inspection, discovery and configurable storage.</p>
+            <details class="project-details">
+              <summary>Limitations and status</summary>
+              <p>Discovery is bounded to one page and 10 MiB of HTML. Media extraction and mirroring depend on optional tools; URL inspection uses HEAD only. The README says licensing is pending.</p>
+            </details>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/GR00T-User-706/grab" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/GR00T-User-706/grab/blob/main/docs/TROUBLESHOOTING.md" target="_blank" rel="noopener noreferrer">Troubleshooting <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/GR00T-User-706/grab/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card project-card" id="netui" data-project="" data-category="Terminal">
+            <div class="card-top">
+              <span>TERMINAL</span>
+            </div>
+            <h3>network_scanner / netui</h3>
+            <p class="project-state">0.5.0 · package metadata</p>
+            <p>Textual-based local network discovery interface with scan, restart and cancel controls.</p>
+            <details class="project-details">
+              <summary>Limitations and status</summary>
+              <p>Python 3.11+ and Textual are required. The public manual is a draft; package metadata and changelog are not aligned. Use only on networks you own or are authorized to inspect.</p>
+            </details>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/GR00T-User-706/network_scanner" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/GR00T-User-706/network_scanner/blob/main/Manpage-draft-netui-1-network_scanner.txt" target="_blank" rel="noopener noreferrer">Draft manual <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/GR00T-User-706/network_scanner/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card project-card" id="python-tui" data-project="" data-category="Terminal">
+            <div class="card-top">
+              <span>TERMINAL</span>
+            </div>
+            <h3>python_tui_apps</h3>
+            <p class="project-state">0.6.0 · main</p>
+            <p>A growing collection of separate Python terminal applications for Termux and Linux.</p>
+            <details class="project-details">
+              <summary>Limitations and status</summary>
+              <p>Each application has its own dependencies and documentation; the collection version is not a compatibility guarantee for every app.</p>
+            </details>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/Zencore-ss/python_tui_apps" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/python_tui_apps/blob/main/README.md" target="_blank" rel="noopener noreferrer">Collection overview <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/python_tui_apps/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card project-card" id="prolog" data-project="" data-category="Terminal">
+            <div class="card-top">
+              <span>TERMINAL</span>
+            </div>
+            <h3>Prolog</h3>
+            <p class="project-state">1.0.0 · setup metadata</p>
+            <p>Project catalogue with CLI, TUI and GUI concepts, file hashing, duplicate detection and a JSON inventory.</p>
+            <details class="project-details">
+              <summary>Limitations and status</summary>
+              <p>The README is brief and its installation example still contains a placeholder. Individual features have not been independently runtime-tested.</p>
+            </details>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/GR00T-User-706/prolog" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/GR00T-User-706/prolog/blob/main/README.md" target="_blank" rel="noopener noreferrer">Project overview <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/GR00T-User-706/prolog/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card project-card" id="svf" data-project="" data-category="Build &amp; packaging">
+            <div class="card-top">
+              <span>BUILD &amp; PACKAGING</span>
+            </div>
+            <h3>SemVer Forge</h3>
+            <p class="project-state">1.8.0 · main</p>
+            <p>Git-aware semantic version tracking, metadata synchronization and changelog tooling through svf.</p>
+            <details class="project-details">
+              <summary>Limitations and status</summary>
+              <p>Requires Python 3.10+ and Git; inspect dry-run results before letting it write project metadata. Release documentation describes local release handling, not artifact publishing.</p>
+            </details>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/Zencore-ss/semver-forge" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/semver-forge/blob/main/README.md" target="_blank" rel="noopener noreferrer">Commands and configuration <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/semver-forge/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card project-card" id="pkgforge" data-project="" data-category="Build &amp; packaging">
+            <div class="card-top">
+              <span>BUILD &amp; PACKAGING</span>
+            </div>
+            <h3>PKGForge</h3>
+            <p class="project-state">1.3.0 · package metadata</p>
+            <p>Manifest-driven native package generation, building and artifact inspection. Debian, Termux and Arch have native build paths.</p>
+            <details class="project-details">
+              <summary>Limitations and status</summary>
+              <p>Termux end-to-end validation is outstanding. RPM and AppImage are scaffolds, not native builds; other backends are planned.</p>
+            </details>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/Zencore-ss/PKGForge" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/PKGForge/blob/main/README.md" target="_blank" rel="noopener noreferrer">Backend status <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/PKGForge/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card project-card" id="manifests" data-project="" data-category="Build &amp; packaging">
+            <div class="card-top">
+              <span>BUILD &amp; PACKAGING</span>
+            </div>
+            <h3>Build Manifest Templates</h3>
+            <p class="project-state">Reference templates · unversioned</p>
+            <p>Starter files for Arch, Debian, Termux, RPM, Alpine, AppImage, Flatpak, Snap and other packaging formats.</p>
+            <details class="project-details">
+              <summary>Limitations and status</summary>
+              <p>Placeholders are not build-ready packages; the proposed PKGForge manifest is not its implemented schema. Validate with native tools.</p>
+            </details>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/GR00T-User-706/build_manifest_templates" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/GR00T-User-706/build_manifest_templates/blob/main/README.md" target="_blank" rel="noopener noreferrer">Template notes <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/GR00T-User-706/build_manifest_templates/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card project-card" id="packages" data-project="" data-category="Build &amp; packaging">
+            <div class="card-top">
+              <span>BUILD &amp; PACKAGING</span>
+            </div>
+            <h3>Zencore package repository</h3>
+            <p class="project-state">Package archive · no repository version</p>
+            <p>Termux package files and archived distributions, organized by project.</p>
+            <details class="project-details">
+              <summary>Limitations and status</summary>
+              <p>Check the actual package version and source repository before installing; the archive has no root README or independent compatibility matrix.</p>
+            </details>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/Zencore-ss/zencore" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/zencore/tree/main/termux" target="_blank" rel="noopener noreferrer">Browse package files <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/zencore/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card project-card" id="myloai" data-project="" data-category="Desktop &amp; AI">
+            <div class="card-top">
+              <span>DESKTOP &amp; AI</span>
+            </div>
+            <h3>MyLoAI Control Center</h3>
+            <p class="project-state">3.1.0 · main</p>
+            <p>PySide6 desktop client for local and remote LLM services, streaming chat, model operations, profiles, plugins and diagnostics.</p>
+            <details class="project-details">
+              <summary>Limitations and status</summary>
+              <p>Requires a separate inference service; features depend on backend support. The feature matrix distinguishes implemented, partial and blocked workflows.</p>
+            </details>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/Zencore-ss/myloai" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/myloai/blob/main/docs/FEATURE_MATRIX.md" target="_blank" rel="noopener noreferrer">Feature matrix <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/myloai/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card project-card" id="locallama" data-project="" data-category="Desktop &amp; AI">
+            <div class="card-top">
+              <span>DESKTOP &amp; AI</span>
+            </div>
+            <h3>locallama-gui</h3>
+            <p class="project-state">1.2.12 · archived</p>
+            <p>Historical repository for MyLoAI Control Center, kept for reference.</p>
+            <details class="project-details">
+              <summary>Limitations and status</summary>
+              <p>Archived; further development belongs in the active MyLoAI repository.</p>
+            </details>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/GR00T-User-706/locallama-gui" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/GR00T-User-706/locallama-gui/blob/main/README.md" target="_blank" rel="noopener noreferrer">Historical documentation <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/GR00T-User-706/locallama-gui/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card project-card" id="website" data-project="" data-category="Web">
+            <div class="card-top">
+              <span>WEB</span>
+            </div>
+            <h3>Zencore-SS website</h3>
+            <p class="project-state">0.1.0 · repository version</p>
+            <p>The source of this personal website: static HTML, CSS, JavaScript and GitHub Pages.</p>
+            <details class="project-details">
+              <summary>Limitations and status</summary>
+              <p>The development branch and live version can differ. Releases and deployment remain separate from development.</p>
+            </details>
+            <div class="project-actions">
+              <a class="project-link" href="https://github.com/Zencore-ss/zencore-ss" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/zencore-ss/tree/development/zencore-ss.site" target="_blank" rel="noopener noreferrer">Browse site source <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Zencore-ss/zencore-ss/blob/development/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="content-copy" data-catalog-empty hidden>No projects match that search.</p>
+        <div class="contact-actions section-tail">
+          <a class="button button-outline" href="https://github.com/orgs/Zencore-ss/repositories" target="_blank" rel="noopener noreferrer">Zencore-SS repositories ↗</a>
+          <a class="button button-outline" href="https://github.com/GR00T-User-706?tab=repositories" target="_blank" rel="noopener noreferrer">GR00T-User-706 repositories ↗</a>
+        </div>
+      </section>
+      <section class="content-section wrap" id="upcoming">
+        <div class="eyebrow">IN THE WORKS</div>
+        <h2>Upcoming work</h2>
+        <p class="content-copy">Features I have documented for future development. They're plans, not working features or release promises.</p>
+        <div class="split">
+          <article class="panel">
+            <h3>FATE</h3>
+            <p>Search and replace, configurable keybindings, full Unicode editing, improved nanorc support, large-file loading and an external tools/plugin interface.</p>
+            <a class="project-link" href="https://github.com/Zencore-ss/FuckingAdvancedTextEditor/blob/development/docs/ROADMAP.md">FATE roadmap ↗</a>
+          </article>
+          <article class="panel">
+            <h3>PKGForge</h3>
+            <p>More native packaging backends and broader real-environment verification, particularly the Termux build path.</p>
+            <a class="project-link" href="https://github.com/Zencore-ss/PKGForge#backend-implementation-status">Backend implementation status ↗</a>
+          </article>
+          <article class="panel">
+            <h3>MyLoAI Control Center</h3>
+            <p>Future concepts include a configuration CLI and multi-model conference chat with explicit turn scheduling and user interruption.</p>
+            <a class="project-link" href="https://github.com/Zencore-ss/myloai/blob/main/docs/FUTURE_PLANS.md">Future plans ↗</a>
+          </article>
+          <article class="panel">
+            <h3>Python terminal applications</h3>
+            <p>Continue expanding the collection of independent terminal applications as new tools are documented and published.</p>
+            <a class="project-link" href="https://github.com/Zencore-ss/python_tui_apps">Application collection ↗</a>
+          </article>
+        </div>
+        <div class="workbench-panel section-tail" id="publishing-roadmap">
+          <div class="eyebrow">2027 DEVELOPMENT ROADMAP</div>
+          <h2>Generation, print and publishing</h2>
+          <p>ZEngine — the Zencore-SS Generation and Print Engine — is my first publishing-development priority. Its foundation is a local, deterministic Python engine with a terminal-first interface. Shadowstep Planner is a separate flagship publication; I want to finish it carefully using the capabilities developed along the way.</p>
+          <p>These are development targets, not release commitments. The phases may overlap as implementation and testing progress.</p>
+          <div class="split">
+            <article class="panel">
+              <h3>January–February · ZEngine foundation</h3>
+              <p>Stabilize the independent core and Python API, expand the TUI, add configurable print profiles, and strengthen reproducibility and validation.</p>
+            </article>
+            <article class="panel">
+              <h3>March–April · Procedural generation</h3>
+              <p>Extend headless vector graphics, coloring-page composition, reusable templates and themes, and additional puzzle generators.</p>
+            </article>
+            <article class="panel">
+              <h3>May–mid-summer · Shadowstep Planner</h3>
+              <p>Audit the existing planner, finish its visual identity, graphics, layouts and content. The target is mid-summer 2027, without rushing its design.</p>
+            </article>
+            <article class="panel">
+              <h3>August–December · Publication readiness</h3>
+              <p>Review proofs, validate the finished planner, prepare listing and distribution material, and aim to have it available for sale by the start of 2028.</p>
+            </article>
+          </div>
+          <p>Alongside this work, smaller original publications can help test ZEngine's real-world capabilities. Every product should pass manual review before it is published.</p>
+        </div>
+      </section>
+      <section class="content-section wrap" id="books">
+        <div class="workbench-panel">
+          <div class="eyebrow">INDEPENDENT PUBLISHING</div>
+          <h2>Books on Amazon</h2>
+          <p>I've started publishing books independently through Amazon Kindle Direct Publishing (KDP). My first book is up on Amazon.</p>
+          <p>This is another direction for my work, alongside software development.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer wrap">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark"><i></i><i></i><i></i></span><span>ZENCORE<span class="brand-period">.</span></span></a>
+      <a class="footer-note" href="palette.html">PALETTE LAB ↗</a>
+      <span class="footer-note">SOFTWARE / SYSTEMS / EXPERIMENTS</span>
+      <span class="footer-copy">© <span data-year></span> ZENCORE-SS</span>
+    </footer>
+  </body>
+</html>

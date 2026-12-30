@@ -1,14 +1,108 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#090A0F"><meta name="description" content="An experimental approach to systems, controlled failure testing, isolation, and responsible technical investigation."><title>Method | Zencore-SS</title><link rel="stylesheet" href="style.css"><script src="site.js" defer></script></head>
-<body><div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="ambient ambient-c"></div>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark"><i></i><i></i><i></i></span><span>ZENCORE<span class="brand-period">.</span></span></a><nav class="nav-links" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Work</a><a href="services.html">Focus</a><a href="ecosystem.html">Workbench</a><a href="security.html" aria-current="page">Method</a><a href="contact.html">Contact</a></nav><a class="header-link" href="about.html">How I work <span>↗</span></a><button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button></header>
-<main><section class="page-hero wrap"><div class="eyebrow">05 / EXPERIMENTAL METHOD</div><h1>Failure is data.<br><span class="gradient-text">If you can contain it.</span></h1><p>I like finding out what happens when a system reaches its limits. The useful part isn't destruction for its own sake. It's the evidence left behind, the explanation, and the ability to rebuild.</p></section>
-<section class="content-section wrap"><div class="split">
-<article class="panel"><h3>Isolate the experiment</h3><p>Use disposable systems, spare devices, snapshots, or test environments when an experiment can break an installation or destroy data. Keep the blast radius intentional.</p></article>
-<article class="panel"><h3>Observe before guessing</h3><p>Capture the actual behavior: logs, errors, configuration, state changes, and the conditions that produced the result.</p></article>
-<article class="panel"><h3>Reproduce and compare</h3><p>Change one relevant variable at a time where practical. Compare the expected behavior with what the system actually did.</p></article>
-<article class="panel"><h3>Keep the result</h3><p>Document what failed, what recovered, what remains unknown, and what the next experiment should test.</p></article>
-</div></section>
-<section class="content-section wrap"><div class="note">Experiments stay on systems and environments I own or am authorized to test. A destructive test belongs in a disposable environment, not on someone else's infrastructure or data.</div></section>
-</main>
-<footer class="site-footer wrap"><a class="brand footer-brand" href="index.html"><span class="brand-mark"><i></i><i></i><i></i></span><span>ZENCORE<span class="brand-period">.</span></span></a><a class="footer-note" href="palette.html">PALETTE LAB ↗</a><span class="footer-note">SOFTWARE / SYSTEMS / EXPERIMENTS</span><span class="footer-copy">© <span data-year></span> ZENCORE-SS</span></footer></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090A0F">
+    <meta name="description" content="An experimental approach to systems, controlled failure testing, isolation, and responsible technical investigation.">
+    <title>Method | Zencore-SS</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+    <div class="ambient ambient-c"></div>
+    <header class="site-header">
+      <a class="brand" href="index.html"><span class="brand-mark"><i></i><i></i><i></i></span><span>ZENCORE<span class="brand-period">.</span></span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Work</a>
+        <a href="services.html">Focus</a>
+        <a href="ecosystem.html">Workbench</a>
+        <a href="security.html" aria-current="page">Method</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="header-link" href="about.html">How I work <span>↗</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    </header>
+    <main>
+      <section class="page-hero wrap">
+        <div class="eyebrow">EXPERIMENTAL METHOD</div>
+        <h1>Break it.<br><span class="gradient-text">Find out why.</span></h1>
+        <p>One of my favorite ways to learn about an operating system is to put it under conditions it was never supposed to survive. I want to see what fails, what keeps running, and what finally makes the system stop functioning.</p>
+      </section>
+      <section class="content-section wrap" id="destructive-labs">
+        <h2>Live destructive labs</h2>
+        <p class="content-copy">I recommend trying controlled destructive experiments when learning Linux. Use a disposable virtual machine or a dedicated throwaway installation with nothing irreplaceable on it. Observe the failure, restore or reinstall, then compare the next experiment.</p>
+        <div class="note" role="note">
+    <strong>Data-loss warning:</strong> These experiments can permanently destroy files, boot information and entire installations. Back up important data first, verify that the backup can be restored, and disconnect it from the test environment. Do not run destructive experiments on a production or personal system containing important data. Use only systems you own or are explicitly authorized to test. A snapshot is not a full backup and is not guaranteed to survive storage destruction.
+  </div>
+        <div class="split section-tail">
+          <article class="panel">
+            <h3>Ownership and permissions</h3>
+            <p>Explore what happens when ownership changes with <code>chown</code> or permissions change with <code>chmod</code>.</p>
+            <p>Start with a temporary directory containing only disposable files. Compare access as different unprivileged users and watch how directory traversal differs from file access.</p>
+          </article>
+          <article class="panel">
+            <h3>Missing files and storage failures</h3>
+            <p>Study the effect of removing disposable files with <code>rm</code> and replacing bytes in a disposable disk image. The <code>dd</code> utility and the special devices <code>/dev/zero</code>, <code>/dev/random</code>, <code>/dev/urandom</code> and <code>/dev/null</code> illustrate different input and output behavior.</p>
+            <p>Never point a write experiment at a host drive or live root filesystem. Test against a replaceable image file in an isolated guest.</p>
+          </article>
+          <article class="panel">
+            <h3>Observe the result</h3>
+            <p>Inspect logs, permissions, process behavior and exit codes. Record what still works and what stops working, and repeat each experiment from a clean baseline.</p>
+          </article>
+          <article class="panel">
+            <h3>Recovery</h3>
+            <p>Restore the guest from a verified snapshot or image, or reinstall completely. Some failures are not recoverable without a usable backup.</p>
+          </article>
+        </div>
+      </section>
+      <section class="content-section wrap" id="recovery">
+        <h2>Snapshots, backups and recovery</h2>
+        <div class="split">
+          <article class="panel">
+            <h3>Timeshift</h3>
+            <p>My preferred tool for system rollback where it is supported. Timeshift protects selected system files and settings; personal data is excluded by default. It is not a full disk backup.</p>
+            <a class="project-link" href="https://github.com/linuxmint/timeshift">Timeshift documentation ↗</a>
+          </article>
+          <article class="panel">
+            <h3>Disk images</h3>
+            <p><code>dd</code> can make a block-level image of an unmounted disk or partition to a separate backup target. Correct device selection matters: reversing the source and destination can destroy the original. Verify the image and recovery method before relying on it.</p>
+          </article>
+          <article class="panel">
+            <h3>File backups with rsync</h3>
+            <p>Use a separate destination to back up selected directories, with suitable options for preserving metadata. Verify important files and keep an independent backup disconnected from destructive tests.</p>
+            <a class="project-link" href="https://rsync.samba.org/">rsync documentation ↗</a>
+          </article>
+          <article class="panel">
+            <h3>KDE Partition Manager</h3>
+            <p>Useful for inspecting, copying and backing up supported partitions. Keep verified recovery media available separately; a copied partition may not be independently bootable.</p>
+            <a class="project-link" href="https://apps.kde.org/partitionmanager/">KDE Partition Manager ↗</a>
+          </article>
+        </div>
+      </section>
+      <section class="content-section wrap" id="scorched-earth">
+        <div class="workbench-panel">
+          <div class="eyebrow">MEDIA SANITIZATION</div>
+          <h2>Scorched Earth Protocol</h2>
+          <p>My name for deliberately retiring storage when its data must not remain accessible. It's a metaphor, not a recommendation to burn or physically damage electronics.</p>
+          <p>Sanitization is different from deleting files. Zero-filling addressable sectors can be relevant to some magnetic drives, but SSDs and flash storage may retain data in remapped or inaccessible areas. Choose a device-appropriate sanitization method and verify it against the sensitivity of the data. A zero-filled readback alone is not a guarantee.</p>
+          <p>Back up and verify anything that needs to be kept before decommissioning. Reuse or recycle equipment safely after appropriate sanitization. If physical destruction is required, use a qualified provider and an electronics recycler certified to an appropriate standard; never burn, crush or dismantle drives yourself as a disposal method.</p>
+          <div class="contact-actions">
+            <a class="button button-outline" href="https://csrc.nist.gov/pubs/sp/800/88/r2/final">NIST media sanitization guidance ↗</a>
+            <a class="button button-outline" href="https://www.epa.gov/electronics-batteries-management/certified-electronics-recyclers">EPA electronics recycling guidance ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer wrap">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark"><i></i><i></i><i></i></span><span>ZENCORE<span class="brand-period">.</span></span></a>
+      <a class="footer-note" href="palette.html">PALETTE LAB ↗</a>
+      <span class="footer-note">SOFTWARE / SYSTEMS / EXPERIMENTS</span>
+      <span class="footer-copy">© <span data-year></span> ZENCORE-SS</span>
+    </footer>
+  </body>
+</html>
