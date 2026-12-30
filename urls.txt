@@ -1,13 +1,14 @@
-https://github.com/GR00T-User-706/python_tui_apps
+GR00T-User-706:
+https://github.com/GR00T-User-706/showMeEverything #first real project - flagship
+https://github.com/GR00T-User-706/grab
 https://github.com/GR00T-User-706/network_scanner
-https://github.com/GR00T-User-706/showMeEverything
-https://github.com/GR00T-User-706/locallama-gui
-https://github.com/GR00T-User-706/build_manifest_templates
-https://github.com/GR00T-User-706/supreme-memory
-https://github.com/GR00T-User-706/prolog
-https://github.com/GR00T-User-706/Root_User
-https://github.com/GR00T-User-706/motorola-xt2613-1-nevada-firmware
-https://github.com/Zencore-ss/myloai
+https://github.com/GR00T-User-706/supreme-memory 
+https://github.com/GR00T-User-706/locallama-gui #historical archive
+Zencore-ss:
+https://github.com/Zencore-ss/zencore-ss # sites source code
+https://github.com/Zencore-ss/FuckingAdvancedTextEditor # Flagship
 https://github.com/Zencore-ss/semver-forge
+https://github.com/Zencore-ss/PKGForge
 https://github.com/Zencore-ss/zencore
-https://github.com/Zencore-ss/zencore-ss
+https://github.com/Zencore-ss/myloai # still in development stages but flagship non the less
+https://github.com/Zencore-ss/python_tui_apps # we shouls double check this one to see ifnthere is any sensative personal data in here bc im unsure
